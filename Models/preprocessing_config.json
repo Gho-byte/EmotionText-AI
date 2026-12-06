@@ -1,0 +1,14 @@
+{
+  "num_words": 10000,
+  "max_len": 42,
+  "oov_token": "<OOV>",
+  "num_classes": 6,
+  "emotions": {
+    "0": "sadness",
+    "1": "joy",
+    "2": "love",
+    "3": "anger",
+    "4": "fear",
+    "5": "surprise"
+  }
+}
